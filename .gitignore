@@ -1,0 +1,19 @@
+# Large downloadable model checkpoints (BLEURT-20-D12, any LLM caches) — not for GitHub
+models/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Logs / scratch from runs
+*.log
+nbrun*.log
+
+# BLEURT scratch files written next to the notebook during scoring
+/llm_answer
+/answers
+/id
+/scores
+
+# Notebook checkpoints
+.ipynb_checkpoints/
